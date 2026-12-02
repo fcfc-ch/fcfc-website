@@ -1,135 +1,135 @@
 {
-  "generated_at": "2026-11-28T14:52:19Z",
+  "generated_at": "2026-12-02T00:51:01Z",
   "items": [
     {
-      "date": "2026-11-26",
-      "tag": "FIN",
-      "company": "Afreximbank",
-      "headline": "Afreximbank to advise $1.5bn Nigeria LNG financing",
-      "summary": "Ibom LNG & Logistics Base has engaged Afreximbank as financial adviser to raise $1.5 billion for a proposed LNG plant in Akwa Ibom State, part of the bank's expanding oil and gas lending book in Nigeria.",
-      "url": "https://www.worldoil.com/news/2026/11/26/ibom-lng-hires-afreximbank-to-help-raise-1-5-billion-for-nigeria-lng-project/",
-      "i18n": {
-        "de": {
-          "headline": "Afreximbank berät 1,5-Mrd.-Dollar-LNG-Projekt in Nigeria",
-          "summary": "Ibom LNG & Logistics Base hat Afreximbank als Finanzberaterin engagiert, um 1,5 Milliarden Dollar für ein geplantes LNG-Werk im nigerianischen Bundesstaat Akwa Ibom aufzubringen; Teil der wachsenden Öl- und Gasfinanzierung der Bank in Nigeria."
-        },
-        "fr": {
-          "headline": "Afreximbank conseille un projet GNL de 1,5 Md$ au Nigeria",
-          "summary": "Ibom LNG & Logistics Base a mandaté Afreximbank comme conseiller financier pour lever 1,5 milliard de dollars pour une usine de GNL projetée dans l'État d'Akwa Ibom, dans le cadre de l'expansion des financements pétrole et gaz de la banque au Nigeria."
-        },
-        "it": {
-          "headline": "Afreximbank consulente per GNL da 1,5 mld $ in Nigeria",
-          "summary": "Ibom LNG & Logistics Base ha incaricato Afreximbank come consulente finanziario per raccogliere 1,5 miliardi di dollari per un impianto GNL previsto nello stato di Akwa Ibom, nell'ambito dell'espansione dei finanziamenti petrolio e gas della banca in Nigeria."
-        }
-      }
-    },
-    {
-      "date": "2026-11-25",
-      "tag": "GOLD",
-      "company": "Ghana Gold Board (GoldBod)",
-      "headline": "GoldBod reports record exports, courts European investors",
-      "summary": "GoldBod facilitated roughly 85 tonnes of artisanal gold exports worth about $11.6 billion between January and October 2026, while its CEO invited European investors into local refining and jewellery manufacturing.",
-      "url": "https://www.gbcghanaonline.com/news/business/goldbod-records/2026/",
-      "i18n": {
-        "de": {
-          "headline": "GoldBod meldet Rekordexporte, wirbt um EU-Investoren",
-          "summary": "GoldBod vermittelte zwischen Januar und Oktober 2026 rund 85 Tonnen Kleinbergbau-Gold im Wert von etwa 11,6 Milliarden Dollar; der CEO lud europäische Investoren zu lokaler Raffination und Schmuckfertigung ein."
-        },
-        "fr": {
-          "headline": "GoldBod annonce des exportations record, courtise l'Europe",
-          "summary": "Entre janvier et octobre 2026, GoldBod a facilité l'exportation d'environ 85 tonnes d'or artisanal pour une valeur de 11,6 milliards de dollars, tout en invitant des investisseurs européens dans l'affinage local et la joaillerie."
-        },
-        "it": {
-          "headline": "GoldBod registra export record, corteggia investitori UE",
-          "summary": "Tra gennaio e ottobre 2026 GoldBod ha gestito l'esportazione di circa 85 tonnellate di oro artigianale per un valore di 11,6 miliardi di dollari, invitando investitori europei nella raffinazione locale e nella gioielleria."
-        }
-      }
-    },
-    {
-      "date": "2026-11-18",
+      "date": "2026-11-27",
       "tag": "NOC",
       "company": "NNPC Ltd",
-      "headline": "NNPC, Nigeria's central bank sign energy financing MoU",
-      "summary": "NNPC Limited signed a Memorandum of Understanding with the Central Bank of Nigeria to align payments and FX conversions with CBN rules and explore asset-backed financing for energy projects.",
-      "url": "https://nnpcgroup.com/insights/press-release-nnpc-cbn-sign-deal-to-enhance-energy-financing",
+      "headline": "NNPC raises December crude formula prices",
+      "summary": "NNPC lifted most official December crude oil formula prices by up to $4.38 per barrel as freight rates eased, changing cargo costs for refiners and traders of West African crude.",
+      "url": "https://wisevoter.com/world/2026/12/01/nigeria-nnpc-raises-december-crude-prices",
       "i18n": {
         "de": {
-          "headline": "NNPC und Nigerias Zentralbank unterzeichnen Finanzierungs-MoU",
-          "summary": "NNPC Limited unterzeichnete mit der nigerianischen Zentralbank (CBN) eine Absichtserklärung, um Zahlungen und Devisenkonversionen an CBN-Vorgaben auszurichten und eine assetbasierte Finanzierung für Energieprojekte zu prüfen."
+          "headline": "NNPC erhöht Dezember-Rohölpreise",
+          "summary": "NNPC hat die meisten offiziellen Dezember-Formelpreise für Rohöl um bis zu 4,38 USD pro Barrel angehoben, da die Frachtraten sanken, was die Kosten für Raffinerien und Händler westafrikanischen Rohöls verändert."
         },
         "fr": {
-          "headline": "NNPC et la banque centrale nigériane signent un accord",
-          "summary": "NNPC Limited a signé un protocole d'accord avec la Banque centrale du Nigeria pour aligner paiements et conversions de devises sur les règles de la CBN et étudier un financement adossé à ses actifs pour des projets énergétiques."
+          "headline": "NNPC relève les prix formules du brut de décembre",
+          "summary": "NNPC a relevé la plupart de ses prix formules officiels du brut pour décembre, jusqu'à 4,38 USD le baril, les taux de fret ayant baissé, modifiant les coûts pour raffineurs et traders de brut ouest-africain."
         },
         "it": {
-          "headline": "NNPC e banca centrale nigeriana firmano intesa finanziaria",
-          "summary": "NNPC Limited ha firmato un memorandum d'intesa con la banca centrale nigeriana per allineare pagamenti e conversioni valutarie alle regole della CBN e valutare un finanziamento garantito da asset per progetti energetici."
+          "headline": "NNPC aumenta i prezzi formula del greggio di dicembre",
+          "summary": "NNPC ha aumentato la maggior parte dei prezzi formula ufficiali del greggio di dicembre fino a 4,38 USD al barile, grazie al calo dei noli, modificando i costi per raffinerie e trader di greggio dell'Africa occidentale."
         }
       }
     },
     {
-      "date": "2026-11-25",
-      "tag": "REF",
-      "company": "Tüpraş",
-      "headline": "Tüpraş sharply raises 2026 refining margin guidance",
-      "summary": "After nine-month net profit jumped roughly 328% on record margins, Tüpraş lifted its 2026 refining margin outlook to $20-22 per barrel from an earlier $13-15 range.",
-      "url": "https://rotaborsa.com/tupras-tuprs-bilanco-yorumu-6/",
-      "i18n": {
-        "de": {
-          "headline": "Tüpraş hebt Raffineriemargen-Prognose 2026 deutlich an",
-          "summary": "Nach einem Anstieg des Neunmonatsgewinns um rund 328 Prozent dank Rekordmargen hob Tüpraş seine Prognose für die Raffineriemarge 2026 von 13-15 auf 20-22 Dollar je Barrel an."
-        },
-        "fr": {
-          "headline": "Tüpraş relève nettement ses prévisions de marges 2026",
-          "summary": "Après une hausse d'environ 328% du bénéfice net sur neuf mois grâce à des marges record, Tüpraş a relevé sa prévision de marge de raffinage 2026 de 13-15 à 20-22 dollars le baril."
-        },
-        "it": {
-          "headline": "Tüpraş alza nettamente le previsioni sui margini 2026",
-          "summary": "Dopo un balzo di circa il 328% dell'utile netto sui nove mesi grazie a margini record, Tüpraş ha alzato le previsioni sul margine di raffinazione 2026 da 13-15 a 20-22 dollari al barile."
-        }
-      }
-    },
-    {
-      "date": "2026-11-09",
+      "date": "2026-11-30",
       "tag": "FIN",
-      "company": "",
-      "headline": "AfDB, TDB agree $200m facility for African trade",
-      "summary": "The African Development Bank approved a $200 million trade finance line of credit for the Trade and Development Bank, expected to catalyse over $1 billion in intra-African trade, including fertiliser and fuel imports.",
-      "url": "https://www.gtreview.com/news/africa/afdb-agrees-us200mn-trade-finance-with-facility-with-tdb/",
+      "company": "Afreximbank",
+      "headline": "Afreximbank backs $1.45bn Angola fertiliser plant",
+      "summary": "Afreximbank signed a $1.45 billion financing agreement with Angola's AMUFERT to build a large urea fertiliser plant in Soyo, supporting Africa's drive for agricultural self-sufficiency.",
+      "url": "https://www.prnewswire.com/news-releases/afreximbank-and-amufert-sa-sign-us1-45-billion-financing-for-angolas-first-large-scale-fertiliser-plant-302952483.html",
       "i18n": {
         "de": {
-          "headline": "AfDB und TDB vereinbaren 200-Mio.-Handelsfinanzierung",
-          "summary": "Die African Development Bank genehmigte eine Handelsfinanzierungslinie über 200 Millionen Dollar für die Trade and Development Bank, die über 1 Milliarde Dollar an innerafrikanischem Handel ankurbeln soll, darunter Dünger- und Treibstoffimporte."
+          "headline": "Afreximbank finanziert Düngemittelwerk in Angola mit 1,45 Mrd.",
+          "summary": "Afreximbank hat eine Finanzierungsvereinbarung über 1,45 Mrd. USD mit dem angolanischen Unternehmen AMUFERT unterzeichnet, um eine grosse Harnstoff-Düngemittelanlage in Soyo zu errichten und Afrikas Agrarautarkie zu fördern."
         },
         "fr": {
-          "headline": "BAD et TDB concluent une facilité de 200 M$ pour le commerce",
-          "summary": "La Banque africaine de développement a approuvé une ligne de financement commercial de 200 millions de dollars pour la Trade and Development Bank, censée générer plus d'un milliard de dollars d'échanges intra-africains, dont engrais et carburants."
+          "headline": "Afreximbank finance une usine d'engrais en Angola pour 1,45 Md",
+          "summary": "Afreximbank a signé un accord de financement de 1,45 milliard USD avec l'angolais AMUFERT pour construire une grande usine d'urée à Soyo, soutenant l'autosuffisance agricole africaine."
         },
         "it": {
-          "headline": "AfDB e TDB concordano facility da 200 mln $ per il commercio",
-          "summary": "La African Development Bank ha approvato una linea di finanziamento commerciale da 200 milioni di dollari per la Trade and Development Bank, destinata a generare oltre 1 miliardo di dollari di scambi intra-africani, inclusi fertilizzanti e carburanti."
+          "headline": "Afreximbank finanzia impianto fertilizzanti in Angola per 1,45 mld",
+          "summary": "Afreximbank ha firmato un accordo di finanziamento da 1,45 miliardi di USD con l'angolana AMUFERT per costruire un grande impianto di urea a Soyo, a sostegno dell'autosufficienza agricola africana."
         }
       }
     },
     {
-      "date": "2026-11-24",
+      "date": "2026-11-28",
+      "tag": "GOLD",
+      "company": "Ghana Gold Board (GoldBod)",
+      "headline": "GoldBod gold exports reach $11.6bn in 2026",
+      "summary": "Ghana's Gold Board generated $11.6 billion from exporting 85.4 tonnes of artisanal gold between January and October 2026, as reforms bring smuggled output into the formal economy.",
+      "url": "https://thebftonline.com/article/goldbod-generates-us-11-6bn-in-gold-exports",
+      "i18n": {
+        "de": {
+          "headline": "GoldBod-Goldexporte erreichen 2026 11,6 Mrd. USD",
+          "summary": "Ghanas Gold Board erzielte zwischen Januar und Oktober 2026 11,6 Mrd. USD durch den Export von 85,4 Tonnen Kleinbergbau-Gold, da Reformen geschmuggeltes Gold in die formelle Wirtschaft zurückführen."
+        },
+        "fr": {
+          "headline": "Les exportations d'or de GoldBod atteignent 1,45 Md en 2026",
+          "summary": "Le Gold Board ghanéen a généré 11,6 milliards USD en exportant 85,4 tonnes d'or artisanal entre janvier et octobre 2026, les réformes ramenant l'or de contrebande dans l'économie formelle."
+        },
+        "it": {
+          "headline": "Export d'oro di GoldBod a 11,6 mld USD nel 2026",
+          "summary": "Il Gold Board del Ghana ha generato 11,6 miliardi di USD esportando 85,4 tonnellate di oro artigianale tra gennaio e ottobre 2026, grazie a riforme che riportano l'oro contrabbandato nell'economia formale."
+        }
+      }
+    },
+    {
+      "date": "2026-11-30",
+      "tag": "BANK",
+      "company": "Stanbic Bank Ghana",
+      "headline": "Stanbic Bank Ghana ranked top-ten company",
+      "summary": "Stanbic Bank Ghana was named the seventh Best Company at the 2026 Ghana Club 100 Awards, a recognition it credited to clients, staff and stakeholders.",
+      "url": "https://www.graphic.com.gh/news/general-news/ghana-news-stanbic-bank-credits-stakeholders-for-top-ranking.html",
+      "i18n": {
+        "de": {
+          "headline": "Stanbic Bank Ghana unter den zehn besten Unternehmen",
+          "summary": "Stanbic Bank Ghana wurde bei den Ghana Club 100 Awards 2026 als siebtbestes Unternehmen ausgezeichnet, eine Anerkennung, die die Bank Kunden, Mitarbeitenden und Stakeholdern zuschrieb."
+        },
+        "fr": {
+          "headline": "Stanbic Bank Ghana classée parmi les dix meilleures entreprises",
+          "summary": "Stanbic Bank Ghana a été nommée septième meilleure entreprise aux Ghana Club 100 Awards 2026, une reconnaissance attribuée à ses clients, employés et parties prenantes."
+        },
+        "it": {
+          "headline": "Stanbic Bank Ghana tra le prime dieci aziende",
+          "summary": "Stanbic Bank Ghana è stata nominata settima migliore azienda ai Ghana Club 100 Awards 2026, un riconoscimento attribuito a clienti, dipendenti e stakeholder."
+        }
+      }
+    },
+    {
+      "date": "2026-12-01",
       "tag": "CTRM",
       "company": "",
-      "headline": "New vendor Qualia challenges established ETRM platforms",
-      "summary": "Industry analysts highlight Qualia as a newer ETRM vendor pursuing rapid deployment and alternative pricing models, part of a broader wave of challengers reshaping the commodity trading and risk management software market.",
-      "url": "https://www.ctrmcenter.com/",
+      "headline": "trawa completes Previse Coral ETRM rollout",
+      "summary": "German energy trading firm trawa finished implementing Previse Systems' Coral ETRM platform, expanding it from Nord Pool power trading into German scheduling and nomination processes.",
+      "url": "https://www.ctrmcenter.com/news/trawa-successfully-completes-previse-coral-rollout-for-power-trading/",
       "i18n": {
         "de": {
-          "headline": "Neuer Anbieter Qualia fordert etablierte ETRM-Systeme heraus",
-          "summary": "Branchenanalysten sehen in Qualia einen neuen ETRM-Anbieter mit schneller Implementierung und alternativen Preismodellen, Teil einer breiteren Welle von Herausforderern im Markt für Rohstoffhandels- und Risikomanagement-Software."
+          "headline": "Trawa schliesst ETRM-Einführung von Previse Coral ab",
+          "summary": "Der deutsche Energiehändler Trawa hat die Implementierung der ETRM-Plattform Coral von Previse Systems abgeschlossen und sie vom Nord-Pool-Stromhandel auf Planungs- und Nominierungsprozesse in Deutschland ausgeweitet."
         },
         "fr": {
-          "headline": "Qualia, nouvel acteur, défie les plateformes ETRM établies",
-          "summary": "Des analystes du secteur présentent Qualia comme un nouvel éditeur ETRM misant sur un déploiement rapide et une tarification alternative, dans une vague plus large de challengers transformant le marché des logiciels CTRM/ETRM."
+          "headline": "Trawa achève le déploiement ETRM de Previse Coral",
+          "summary": "Le négociant allemand en énergie Trawa a terminé l'implémentation de la plateforme ETRM Coral de Previse Systems, l'étendant du trading d'électricité Nord Pool aux processus de planification en Allemagne."
         },
         "it": {
-          "headline": "Il nuovo vendor Qualia sfida le piattaforme ETRM affermate",
-          "summary": "Gli analisti del settore indicano Qualia come un nuovo fornitore ETRM che punta su implementazione rapida e modelli di pricing alternativi, parte di un'ondata più ampia di sfidanti che ridisegna il mercato del software CTRM/ETRM."
+          "headline": "Trawa completa l'implementazione ETRM di Previse Coral",
+          "summary": "Il trader energetico tedesco Trawa ha completato l'implementazione della piattaforma ETRM Coral di Previse Systems, estendendola dal trading elettrico Nord Pool ai processi di pianificazione in Germania."
+        }
+      }
+    },
+    {
+      "date": "2026-12-01",
+      "tag": "LOG",
+      "company": "",
+      "headline": "More tankers struck in Strait of Hormuz",
+      "summary": "Several commercial vessels were hit by projectiles in the Strait of Hormuz and nearby waters, keeping maritime threat levels severe and supporting Brent crude prices.",
+      "url": "https://www.engine.online/news/middle-east-war-more-commercial-vessels-get-hit-by-missiles-84d2",
+      "i18n": {
+        "de": {
+          "headline": "Weitere Tanker in der Strasse von Hormuz getroffen",
+          "summary": "Mehrere Handelsschiffe wurden in der Strasse von Hormuz und angrenzenden Gewässern von Geschossen getroffen; die Gefahrenstufe bleibt hoch und stützt die Brent-Ölpreise."
+        },
+        "fr": {
+          "headline": "Nouveaux tankers touchés dans le détroit d'Ormuz",
+          "summary": "Plusieurs navires commerciaux ont été touchés par des projectiles dans le détroit d'Ormuz et les eaux voisines; le niveau de menace maritime reste élevé, soutenant les prix du Brent."
+        },
+        "it": {
+          "headline": "Altre petroliere colpite nello Stretto di Hormuz",
+          "summary": "Diverse navi commerciali sono state colpite da proiettili nello Stretto di Hormuz e nelle acque vicine; il livello di minaccia marittima resta elevato, sostenendo i prezzi del Brent."
         }
       }
     }
