@@ -170,4 +170,4 @@ that script — edit it, run `python scripts/build_advisory.py`, and commit the 
   validates the request and opens the visitor's email app pre-filled to info@fcfc.ch; it never
   claims a request was sent. To submit directly, set `FORM_ENDPOINT` in the script to an approved
   form backend and rebuild.
-- When adding a product, also add it to `sitemap.xml` and to the homepage block in `index.html`.
+- When adding a product, also add it to `sitemap.xml`, to the homepage block in `index.html` and its homepage strings to `translations/*.json`.

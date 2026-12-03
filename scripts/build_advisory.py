@@ -30,7 +30,7 @@ import os
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
 OUT = os.path.join(ROOT, "advisory-solutions")
 SITE = "https://www.fcfc.ch"
-CSS_V = "20261203b"
+CSS_V = "20261203c"
 JS_V = "20261203a"
 
 SHOW_STARTING_PRICES = True
@@ -52,6 +52,7 @@ ICONS = {
     "flow": '<circle cx="5" cy="6" r="2.2"/><circle cx="19" cy="6" r="2.2"/><circle cx="12" cy="18" r="2.2"/><path d="M7.2 6h9.6M6.2 7.9l4.6 8.2M17.8 7.9l-4.6 8.2"/>',
     "shield": '<path d="M12 2.8l7.5 3v5.6c0 4.6-3.1 8.4-7.5 9.8-4.4-1.4-7.5-5.2-7.5-9.8V5.8z"/><path d="M8.6 12l2.4 2.4 4.6-4.8"/>',
     "launch": '<path d="M4 21V4"/><path d="M4 4.5h12.5l-2.2 3.8 2.2 3.8H4"/><path d="M2.5 21h9"/>',
+    "ops": '<path d="M12 3l9 4.5-9 4.5-9-4.5z"/><path d="M3 12l9 4.5 9-4.5"/><path d="M3 16.5L12 21l9-4.5"/>',
     "compass": '<circle cx="12" cy="12" r="9"/><path d="M15.6 8.4l-2.1 5.1-5.1 2.1 2.1-5.1z"/>',
     "independent": '<path d="M12 3v18M5 7h14"/><path d="M5 7l-2.5 6a2.6 2.6 0 005 0zM19 7l-2.5 6a2.6 2.6 0 005 0z"/><path d="M8 21h8"/>',
     "expertise": '<path d="M3 20h18"/><path d="M5 20V10M10 20V6M15 20v-8M20 20V4"/>',
@@ -202,6 +203,36 @@ PRODUCTS = [
         "cta": "Discuss an Advisory Partnership",
         "meta": "Fractional COO and strategic advisory for commodity trading businesses: ongoing senior support on trading operations, CTRM oversight, technology strategy and transformation. FC Finance Consulting, Zug.",
     },
+    {
+        "slug": "outsourced-trading-operations",
+        "num": "06",
+        "name": "Outsourced Commodity Trading Operations",
+        "icon": "ops",
+        "kind": "ongoing",
+        "kind_label": "Ongoing service",
+        "headline": "You focus on trading. We take care of the operations.",
+        "short": "End-to-end operational support for small and growing trading companies, from trade capture to settlement and reconciliation.",
+        "value": "Flexible, end-to-end operational support for small and growing commodity trading companies, covering the full deal lifecycle — from trade capture and contract execution to logistics, settlement and reconciliation.",
+        "audience": ["Small and medium-sized trading houses", "Commodity trading startups", "Growing companies without a dedicated back office",
+                     "Trading teams opening a new book or commodity", "Founders", "CFO"],
+        "challenges": ["No dedicated operations team", "Traders spending time on contracts, documents and invoices", "Key-person dependency in operations",
+                       "Delays in documentation, invoicing and payments", "Errors and gaps in reconciliations", "High cost of building an in-house back office too early"],
+        "scope": ["Trade capture and deal maintenance", "Contract execution and trade confirmations", "Logistics and shipment coordination",
+                  "Shipping and trade documentation", "Letters of credit and documentary collections", "Invoicing and payments",
+                  "Settlement and reconciliation", "Operational reporting"],
+        "deliverables_note": "Depending on the agreed service:",
+        "deliverables": ["Agreed operating procedures and service levels", "Trade and contract records maintained in your systems",
+                         "Shipment and documentation tracking", "Invoices and settlement statements", "Reconciliation reports",
+                         "Regular operational reporting to management"],
+        "benefits": ["Traders free to focus on trading", "Operations that scale with your volumes", "Lower fixed costs than an in-house back office",
+                     "Fewer errors and delays in documentation and settlement", "Continuity that does not depend on individual employees"],
+        "outcomes": ["Traders free to focus on trading", "Lower fixed costs than an in-house back office", "Operations that scale with your volumes"],
+        "duration": None,
+        "engagement": "Ongoing service with agreed scope, volumes and service levels. Can start with a single commodity or a defined set of trades.",
+        "model": "Monthly service agreement",
+        "cta": "Discuss Outsourced Operations",
+        "meta": "Outsourced commodity trading operations for small and growing trading companies: trade capture, contracts, logistics, documentation, invoicing, settlement and reconciliation. FC Finance Consulting, Zug.",
+    },
 ]
 
 PRICING_NOTE = ("Budgets are indicative ranges excluding VAT and expenses. Every engagement is scoped with you first; "
@@ -323,6 +354,8 @@ def footer():
 
 
 def kind_label(p):
+    if p.get("kind_label"):
+        return p["kind_label"]
     return "Ongoing advisory" if p["kind"] == "ongoing" else "Project-based"
 
 
@@ -486,7 +519,7 @@ def overview():
         ],
     }
     out = head("Advisory Solutions for Commodity Trading Businesses — FC Finance Consulting GmbH",
-               "Productised consulting for commodity trading businesses: CTRM Health Check, Trading Operations Diagnostic, EMIR & REMIT Readiness Review, Trading Desk Launch and Fractional COO advisory. Independent, Zug-based.",
+               "Consulting and operational services for commodity trading businesses: CTRM Health Check, Trading Operations Diagnostic, EMIR & REMIT Readiness Review, Trading Desk Launch, Fractional COO advisory and outsourced trading operations. Independent, Zug-based.",
                "/advisory-solutions/", ld)
     out += topbar()
     out += f"""
@@ -511,7 +544,7 @@ def overview():
       <h2 class="ai-h2" id="solutions-title">Defined scope, clear deliverables</h2>
       <div class="ai-cards">{''.join(card(p) for p in project)}
       </div>
-      <div class="section-label ai-label-gap">Ongoing advisory</div>
+      <div class="section-label ai-label-gap">Ongoing advisory &amp; services</div>
       <div class="ai-cards ai-cards-ongoing">{''.join(card(p) for p in ongoing)}
       </div>
       <p class="ai-pricing-note">{PRICING_NOTE if SHOW_STARTING_PRICES else PRICING_NOTE_HIDDEN}</p>
