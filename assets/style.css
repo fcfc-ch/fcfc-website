@@ -1149,3 +1149,4 @@ h1, h2, h3, h4, .hero-lede, .practice p, .counterparty p, .fact dd { overflow-wr
 .ai-card-term { flex-direction: column; gap: 8px; }
 .ai-card-term > div { display: flex; flex-wrap: wrap; gap: 4px 10px; align-items: baseline; }
 .ai-terms-note { margin: -8px 0 16px; font-size: 12.5px; line-height: 1.5; color: var(--gray); }
+.topbar-brand { flex-shrink: 0; }

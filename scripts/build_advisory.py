@@ -30,7 +30,7 @@ import os
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
 OUT = os.path.join(ROOT, "advisory-solutions")
 SITE = "https://www.fcfc.ch"
-CSS_V = "20261203a"
+CSS_V = "20261203b"
 JS_V = "20261203a"
 
 SHOW_STARTING_PRICES = True
@@ -291,7 +291,6 @@ def topbar():
       <a href="/#banks">Trade finance</a>
       <a href="/#news">Desk notes</a>
     </div>
-    <a class="topbar-mail" href="mailto:{CONTACT_EMAIL}">{CONTACT_EMAIL}</a>
   </div>
 </nav>
 """
