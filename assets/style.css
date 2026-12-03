@@ -1107,7 +1107,7 @@ h1, h2, h3, h4, .hero-lede, .practice p, .counterparty p, .fact dd { overflow-wr
 .home-solutions-head { display: flex; flex-wrap: wrap; align-items: end; justify-content: space-between; gap: 16px 40px; margin-bottom: 32px; }
 .home-solutions-head .ai-h2 { margin: 0 0 10px; }
 .home-solutions-head p { margin: 0; color: var(--graphite-60); max-width: 62ch; }
-.home-solutions-list { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(5, 1fr); gap: 1px; background: var(--hairline); border: 1px solid var(--hairline); }
+.home-solutions-list { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(3, 1fr); gap: 1px; background: var(--hairline); border: 1px solid var(--hairline); }
 .home-solutions-list a { display: flex; flex-direction: column; height: 100%; padding: 24px 20px 22px; background: var(--paper); text-decoration: none; color: var(--graphite); transition: background .15s ease; }
 .home-solutions-list a:hover { background: var(--paper-dim); }
 .home-solutions-list .ai-icon { margin-bottom: 18px; }
@@ -1122,7 +1122,6 @@ h1, h2, h3, h4, .hero-lede, .practice p, .counterparty p, .fact dd { overflow-wr
 
 @media (max-width: 1000px) {
   .home-solutions-list { grid-template-columns: repeat(2, 1fr); }
-  .home-solutions-list li.hs-ongoing { grid-column: 1 / -1; }
 }
 @media (max-width: 900px) {
   .ai-cards { grid-template-columns: 1fr; }
@@ -1150,3 +1149,4 @@ h1, h2, h3, h4, .hero-lede, .practice p, .counterparty p, .fact dd { overflow-wr
 .ai-card-term > div { display: flex; flex-wrap: wrap; gap: 4px 10px; align-items: baseline; }
 .ai-terms-note { margin: -8px 0 16px; font-size: 12.5px; line-height: 1.5; color: var(--gray); }
 .topbar-brand { flex-shrink: 0; }
+@media (min-width: 561px) { .ai-related-list li:last-child:nth-child(odd) { grid-column: 1 / -1; } }
