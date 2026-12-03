@@ -164,9 +164,8 @@ November 2026 redesign is also kept in the branch `backup/before-redesign`.
 that script — edit it, run `python scripts/build_advisory.py`, and commit the regenerated
 `advisory-solutions/` folder. Never edit the generated pages by hand. The pages are English only.
 
-- **Pricing** — indicative internal prices are not stored in this repository (everything here is
-  public). They are kept in the internal project notes. To show public starting prices, set
-  `SHOW_STARTING_PRICES = True` and fill in `STARTING_PRICES` in the script.
+- **Indicative budgets** — shown publicly from `STARTING_PRICES` in the script. Set
+  `SHOW_STARTING_PRICES = False` and rebuild to hide them ("Pricing upon request" instead).
 - **Consultation form** (`assets/advisory.js`) — the site has no server, so by default the form
   validates the request and opens the visitor's email app pre-filled to info@fcfc.ch; it never
   claims a request was sent. To submit directly, set `FORM_ENDPOINT` in the script to an approved

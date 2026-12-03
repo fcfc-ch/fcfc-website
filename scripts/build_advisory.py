@@ -12,10 +12,8 @@ and every page picks it up. Run after editing, then commit the generated pages:
 
 Pricing
 -------
-Indicative internal prices are deliberately NOT stored in this repository: everything in it
-is published by GitHub Pages. They are kept in the internal project notes only.
-To show public starting prices later, set SHOW_STARTING_PRICES = True and fill in
-STARTING_PRICES (e.g. {"ctrm-health-check": "from CHF 5,000"}), then rebuild.
+Indicative budgets are published (decision Dec 2026) via STARTING_PRICES below. To hide them
+again, set SHOW_STARTING_PRICES = False and rebuild; pages then show "Pricing upon request".
 
 Consultation form
 -----------------
@@ -35,8 +33,14 @@ SITE = "https://www.fcfc.ch"
 CSS_V = "20261203a"
 JS_V = "20261203a"
 
-SHOW_STARTING_PRICES = False
-STARTING_PRICES = {}          # slug -> public label, only used when SHOW_STARTING_PRICES is True
+SHOW_STARTING_PRICES = True
+STARTING_PRICES = {           # slug -> public indicative budget, shown when SHOW_STARTING_PRICES is True
+    "ctrm-health-check": "CHF 5,000–12,000",
+    "trading-operations-diagnostic": "CHF 8,000–20,000",
+    "emir-remit-readiness": "CHF 5,000–15,000",
+    "trading-desk-launch": "CHF 20,000–60,000+, depending on complexity",
+    "fractional-coo": "CHF 4,000–12,000 per month",
+}
 FORM_ENDPOINT = ""            # empty = email hand-off (no server available)
 CONTACT_EMAIL = "info@fcfc.ch"
 
@@ -200,6 +204,11 @@ PRODUCTS = [
     },
 ]
 
+PRICING_NOTE = ("Budgets are indicative ranges excluding VAT and expenses. Every engagement is scoped with you first; "
+                "the final fee is set out in a written proposal once we understand your requirements.")
+PRICING_NOTE_HIDDEN = ("Every engagement is scoped with you first. Fixed-scope engagements, tailored project proposals and "
+                       "monthly advisory retainers are priced upon request, once we understand your requirements.")
+
 FORM_OPTIONS = [p.get("form_name", p["name"]) for p in PRODUCTS] + ["Other / Not sure yet"]
 
 PROCESS = [
@@ -219,6 +228,10 @@ WHY = [
 ]
 
 e = html.escape
+
+
+def has_price(p):
+    return bool(SHOW_STARTING_PRICES and STARTING_PRICES.get(p["slug"]))
 
 
 def price_line(p):
@@ -321,6 +334,7 @@ def term_line(p):
 def card(p, heading="h3"):
     outs = "".join(f"<li>{e(o)}</li>" for o in p["outcomes"])
     term_label = "Indicative duration" if p["duration"] else "Engagement model"
+    budget = f'<div><dt>Indicative budget</dt><dd>{e(price_line(p))}</dd></div>' if has_price(p) else ""
     return f"""
         <article class="ai-card{' ai-card-ongoing' if p['kind'] == 'ongoing' else ''}">
           <div class="ai-card-top">
@@ -330,7 +344,7 @@ def card(p, heading="h3"):
           <{heading} class="ai-card-title"><a href="/advisory-solutions/{p['slug']}/">{e(p['name'])}</a></{heading}>
           <p class="ai-card-value">{e(p['short'])}</p>
           <ul class="ai-outcomes" aria-label="Key outcomes">{outs}</ul>
-          <dl class="ai-card-term"><dt>{term_label}</dt><dd>{e(term_line(p))}</dd></dl>
+          <dl class="ai-card-term"><div><dt>{term_label}</dt><dd>{e(term_line(p))}</dd></div>{budget}</dl>
           <div class="ai-card-actions">
             <a class="link-cta" href="/advisory-solutions/{p['slug']}/#request">{e(p['cta'])}<span aria-hidden="true">&rarr;</span></a>
             <a class="ai-more" href="/advisory-solutions/{p['slug']}/">Learn more<span class="sr-only"> about {e(p['name'])}</span></a>
@@ -501,7 +515,7 @@ def overview():
       <div class="section-label ai-label-gap">Ongoing advisory</div>
       <div class="ai-cards ai-cards-ongoing">{''.join(card(p) for p in ongoing)}
       </div>
-      <p class="ai-pricing-note">Every engagement is scoped with you first. Fixed-scope engagements, tailored project proposals and monthly advisory retainers are priced upon request, once we understand your requirements.</p>
+      <p class="ai-pricing-note">{PRICING_NOTE if SHOW_STARTING_PRICES else PRICING_NOTE_HIDDEN}</p>
     </div>
   </section>
 {process_block()}
@@ -535,7 +549,8 @@ def detail(p):
     if p.get("engagement"):
         term_rows.append(("Engagement model", p["engagement"]))
     term_rows.append(("Commercial model", p["model"]))
-    term_rows.append(("Pricing", price_line(p)))
+    term_rows.append(("Indicative budget" if has_price(p) else "Pricing", price_line(p)))
+    budget_note = '<p class="ai-terms-note">Indicative range, excl. VAT and expenses. Final fee per written proposal.</p>' if has_price(p) else ""
     terms = "".join(f"<div><dt>{e(a)}</dt><dd>{e(b)}</dd></div>" for a, b in term_rows)
     deliv_note = f'<p class="ai-block-note">{e(p["deliverables_note"])}</p>' if p.get("deliverables_note") else ""
     deliv = "".join(f"<li>{e(i)}</li>" for i in p["deliverables"])
@@ -585,7 +600,7 @@ def detail(p):
     </div>
     <aside class="ai-terms" aria-label="Engagement terms">
       <dl>{terms}</dl>
-      <a class="btn" href="#request">{e(p['cta'])}</a>
+      {budget_note}<a class="btn" href="#request">{e(p['cta'])}</a>
     </aside>
   </div>
 </header>
