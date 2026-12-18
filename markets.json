@@ -1,29 +1,29 @@
 {
-  "generated_at": "2026-12-18T11:19:56Z",
+  "generated_at": "2026-12-18T18:08:00Z",
   "fx": [
     {
       "pair": "EUR/CHF",
-      "value": 0.9302,
-      "change_pct": -0.25,
-      "date": "2026-12-17"
+      "value": 0.9293,
+      "change_pct": -0.1,
+      "date": "2026-12-18"
     },
     {
       "pair": "USD/CHF",
-      "value": 0.8684,
-      "change_pct": -0.32,
-      "date": "2026-12-17"
+      "value": 0.8682,
+      "change_pct": -0.03,
+      "date": "2026-12-18"
     },
     {
       "pair": "GBP/CHF",
-      "value": 1.1094,
-      "change_pct": -0.21,
-      "date": "2026-12-17"
+      "value": 1.111,
+      "change_pct": 0.14,
+      "date": "2026-12-18"
     },
     {
       "pair": "100 JPY/CHF",
-      "value": 0.5388,
-      "change_pct": 0.18,
-      "date": "2026-12-17"
+      "value": 0.5376,
+      "change_pct": -0.22,
+      "date": "2026-12-18"
     }
   ],
   "commodities": [],
